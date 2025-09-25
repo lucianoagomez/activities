@@ -1,0 +1,187 @@
+header {
+    padding: 15px 0;
+    background-color: #f1e9e9d7;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    color: #0A192F; 
+}
+
+header > h1 {
+    font-size: 35px;
+    font-weight: 600; 
+    margin-bottom: 10px;
+}
+
+header > p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+main {
+    background: #2b3b77;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 0;
+}
+
+.sobre-mi {
+    background: #F5F5F5;
+    width: 70%;
+    padding: 15px 0;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.sobre-mi > h2 {
+    font-size: 23px;
+    font-weight: 600;
+    color: #0A192F;
+    margin-bottom: 10px;
+}
+
+.sobre-mi > p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0A192F;
+}
+
+.mis-tecnologías-favoritas {
+    background: #0A192F;
+    width: 70%;
+    padding: 15px 0;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.mis-tecnologías-favoritas > h2 {
+    font-size: 23px;
+    font-weight: 600;
+    color: #f5f5f5;
+    margin-bottom: 10px;
+}
+
+.mis-tecnologías-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.mis-tecnologías-container > div {
+    width: 25%;
+    object-fit: contain;
+}
+
+.mis-tecnologías-container > div > h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #b0bec5;
+    margin-bottom: 10px;
+}
+
+.mis-tecnologías-container > div > img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;   
+}
+
+.mis-actividades-favoritas {
+    background: #b0bec5;
+    width: 70%;
+    padding: 15px 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.actividades-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    gap: 5px;
+}
+
+.input-group > label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+}
+
+.input-group > input, .input-group > textarea {
+    border: 0;
+    background: #f5f5f5;
+    padding: 10px;
+    font-size: 13px;
+    outline: 0;
+    border-radius: 15px;
+}
+
+.input-group > input:focus, .input-group > textarea:focus {
+    outline: 2px solid #0A192F;
+}
+
+.input-group > textarea {
+    height: 100px;
+    resize: none;
+}
+
+.actividades-form > button {
+    background: #0A192F;
+    font-size: 18px;
+    color: #f5f5f5;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 15px 0;
+    border: 0;
+    cursor: pointer;
+}
+
+.actividades-form > button:hover {
+    opacity: 0.8;
+}
+
+.container-activity-card {
+    width: calc(100% - 20px);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.container-activity-card {
+    font-size: 15px;
+    color: #0A192F;
+    font-weight: 600;
+}
+
+.container-activity-card > img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.container-activity-card > button {
+    background: #f5f5f5;;
+font-size: 12px;
+    color: #0A192F;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 2px 0;
+    border: 0;
+    cursor: pointer;
+}
+
+.container-activity-card > button {
+  opacity: 0.8;
+}

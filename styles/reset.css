@@ -1,0 +1,65 @@
+/* reset.css */
+
+/* 1. Elimina márgenes, paddings y bordes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 0;
+}
+
+/* 2. Hereda tipografía y asegura estilos base coherentes */
+html, body {
+  height: 100%;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+/* 3. Mejora imágenes, videos, etc. */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 4. Normaliza elementos interactivos */
+button, input, textarea, select {
+  font: inherit;
+  background: none;
+  border: none;
+  outline: none;
+  color: inherit;
+}
+
+/* 5. Listas sin estilos por defecto */
+ul, ol {
+  list-style: none;
+}
+
+/* 6. Tablas sin espacios por defecto */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* 7. Enlaces sin subrayado por defecto */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 8. Evita problemas con quotes en blockquotes y q */
+blockquote, q {
+  quotes: none;
+}
+
+blockquote::before, blockquote::after,
+q::before, q::after {
+  content: '';
+}
+
+/* 9. Establece estilos consistentes para elementos HTML5 */
+article, aside, details, figcaption, figure,
+footer, header, main, nav, section, summary {
+  display: block;
+}
